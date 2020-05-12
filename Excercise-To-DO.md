@@ -14,6 +14,8 @@ IAM and EC2 Module :
 1. Create a IAM Group.
 1. Set Password Policy.
 1. Create an Ec2 Free instance with desired configurations.
+1. Connect Your instance with MAx/linux using commands
+1. Connect your instance using windows 10 using puttey.
 
 
 
